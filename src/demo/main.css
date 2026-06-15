@@ -1,0 +1,32 @@
+:root {
+  font-family: system-ui, -apple-system, sans-serif;
+  color: #1f2937;
+  background: #f9fafb;
+}
+
+body {
+  margin: 0;
+}
+
+.demo {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 2rem 1.5rem;
+}
+
+.demo h2 {
+  margin-top: 2rem;
+}
+
+.demo .row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  align-items: center;
+}
+
+.demo code {
+  background: #eef2ff;
+  padding: 0.1em 0.35em;
+  border-radius: 4px;
+}

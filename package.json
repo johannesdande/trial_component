@@ -1,0 +1,44 @@
+{
+  "name": "trial-component",
+  "version": "0.1.0",
+  "description": "Reusable React components, installable via npm + git.",
+  "type": "module",
+  "files": [
+    "dist"
+  ],
+  "main": "./dist/trial-component.cjs",
+  "module": "./dist/trial-component.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/trial-component.js",
+      "require": "./dist/trial-component.cjs"
+    },
+    "./style.css": "./dist/trial-component.css"
+  },
+  "sideEffects": [
+    "**/*.css"
+  ],
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "typecheck": "tsc --noEmit",
+    "preview": "vite preview",
+    "prepare": "vite build"
+  },
+  "peerDependencies": {
+    "react": ">=18",
+    "react-dom": ">=18"
+  },
+  "devDependencies": {
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "@vitejs/plugin-react": "^4.3.4",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "typescript": "^5.7.0",
+    "vite": "^6.0.0",
+    "vite-plugin-dts": "^4.4.0"
+  }
+}
